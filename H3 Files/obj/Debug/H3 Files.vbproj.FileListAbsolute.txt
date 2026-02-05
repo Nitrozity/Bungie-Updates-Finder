@@ -1,0 +1,12 @@
+C:\Users\Shane\source\repos\H3 Files\H3 Files\bin\Debug\H3 Files.exe.config
+C:\Users\Shane\source\repos\H3 Files\H3 Files\bin\Debug\H3 Files.exe
+C:\Users\Shane\source\repos\H3 Files\H3 Files\bin\Debug\H3 Files.pdb
+C:\Users\Shane\source\repos\H3 Files\H3 Files\bin\Debug\H3 Files.xml
+C:\Users\Shane\source\repos\H3 Files\H3 Files\obj\Debug\H3 Files.vbprojAssemblyReference.cache
+C:\Users\Shane\source\repos\H3 Files\H3 Files\obj\Debug\H3_Files.Form1.resources
+C:\Users\Shane\source\repos\H3 Files\H3 Files\obj\Debug\H3_Files.Resources.resources
+C:\Users\Shane\source\repos\H3 Files\H3 Files\obj\Debug\H3 Files.vbproj.GenerateResource.cache
+C:\Users\Shane\source\repos\H3 Files\H3 Files\obj\Debug\H3 Files.vbproj.CoreCompileInputs.cache
+C:\Users\Shane\source\repos\H3 Files\H3 Files\obj\Debug\H3 Files.exe
+C:\Users\Shane\source\repos\H3 Files\H3 Files\obj\Debug\H3 Files.xml
+C:\Users\Shane\source\repos\H3 Files\H3 Files\obj\Debug\H3 Files.pdb
